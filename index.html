@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>🛍️ My Shop</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <h1>🛍️ My Small Items Shop</h1>
+    <p id="greeting"></p>
+  </div>
+
+  <div class="search-bar">
+    <input type="text" id="search" placeholder="Search products...">
+  </div>
+
+  <div id="products" class="products-grid"></div>
+
+  <div class="cart-bar">
+    <div>Cart: <span id="cart-count">0</span> items</div>
+    <div id="cart-total">$0</div>
+    <button id="view-cart-btn">View Cart</button>
+  </div>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Your Cart</h2>
+      <div id="cart-items"></div>
+      <div class="total">Total: <span id="modal-total">$0</span></div>
+      <button id="checkout-btn" class="main-btn">Send Order to Shop Group</button>
+      <button id="close-modal" class="secondary-btn">Continue Shopping</button>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
